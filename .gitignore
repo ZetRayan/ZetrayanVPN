@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# PyInstaller / builds / binaries
+build/
+dist/
+*.spec
+*.exe
+
+# Xray runtime core & geo databases (download via scripts/download_core.ps1)
+core/*.exe
+core/*.dll
+core/*.dat
+
+# Local user state, routing rules, logs & runtime configs
+data/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
