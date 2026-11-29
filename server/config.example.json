@@ -1,0 +1,7 @@
+{
+  "subscription_url": "",
+  "happ_headers": {},
+  "target_bridge_count": 4,
+  "initial_warp_slots": 4,
+  "exclude_hosts": []
+}
